@@ -1,0 +1,32 @@
+{
+  "timestamp": "2025-10-19T16:46:35.533970",
+  "topic": "Existencialismo e Liberdade",
+  "caption": "A liberdade te assusta? Que bom! Sinal de que você está vivo e consciente do seu poder de escolha. Use-o com sabedoria! 😉 #existencialismo #liberdade #sartre #filosofiamoderna #autoconhecimento #responsabilidade #escolhas #angustia #poder #reflexão",
+  "hashtags": [
+    "filosofia",
+    "reflexao",
+    "pensamento",
+    "existencialismo",
+    "liberdade",
+    "sartre",
+    "autoconhecimento",
+    "escolhas",
+    "responsabilidade",
+    "angustia"
+  ],
+  "image_paths": [
+    "output/temp/slide_1.png",
+    "output/temp/slide_2.png",
+    "output/temp/slide_3.png",
+    "output/temp/slide_4.png",
+    "output/temp/slide_5.png"
+  ],
+  "alt_texts": [
+    "Slide 1: Texto: Você se sente livre ou aprisionado pelas suas escolhas?",
+    "Slide 2: Texto: Existencialismo: filosofia da responsabilidade e liberdade.",
+    "Slide 3: Texto: Exemplo do cardápio: cada escolha define a sua experiência.",
+    "Slide 4: Texto: Aplicação: Assuma o controle das suas decisões diárias.",
+    "Slide 5: Texto: Citação de Sartre sobre a condenação à liberdade."
+  ],
+  "status": "MOCK_PUBLISHED"
+}

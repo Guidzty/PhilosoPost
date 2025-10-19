@@ -1,0 +1,32 @@
+{
+  "timestamp": "2025-10-19T16:44:30.744239",
+  "topic": "Existencialismo e Liberdade",
+  "caption": "Abrace sua liberdade! O existencialismo nos lembra que somos autores da nossa própria história. Quais escolhas você fará hoje para construir a vida que deseja? Compartilhe nos comentários! 👇 #existencialismo #liberdade #sartre #filosofia #autoconhecimento #responsabilidade #escolhas #vidaplena #reflexão #pensamentos",
+  "hashtags": [
+    "filosofia",
+    "reflexao",
+    "pensamento",
+    "existencialismo",
+    "liberdade",
+    "sartre",
+    "autoconhecimento",
+    "responsabilidade",
+    "escolhas",
+    "vidaplena"
+  ],
+  "image_paths": [
+    "output/temp/slide_1.png",
+    "output/temp/slide_2.png",
+    "output/temp/slide_3.png",
+    "output/temp/slide_4.png",
+    "output/temp/slide_5.png"
+  ],
+  "alt_texts": [
+    "Slide 1: Texto 'Liberdade: benção ou fardo?' sobre fundo abstrato.",
+    "Slide 2: Definição de existencialismo e liberdade.",
+    "Slide 3: Imagem de um escultor trabalhando em uma estátua de mármore como metáfora.",
+    "Slide 4: Texto sobre como aplicar o conceito de liberdade no dia a dia.",
+    "Slide 5: Citação de Sartre sobre a condenação à liberdade."
+  ],
+  "status": "MOCK_PUBLISHED"
+}
