@@ -1,0 +1,32 @@
+{
+  "timestamp": "2025-10-19T16:42:12.378693",
+  "topic": "Estoicismo e Resiliência",
+  "caption": "Aprenda a ser como o bambu: forte e flexível. O Estoicismo te dá as ferramentas para enfrentar qualquer tempestade. 💪 #estoicismo #resiliencia #filosofiapratica #autoconhecimento #superacao #mindset #desafios #força #transformacao #sabedoria",
+  "hashtags": [
+    "filosofia",
+    "reflexao",
+    "pensamento",
+    "estoicismo",
+    "resiliencia",
+    "filosofiapratica",
+    "autoconhecimento",
+    "superacao",
+    "mindset",
+    "desafios"
+  ],
+  "image_paths": [
+    "output/temp/slide_1.png",
+    "output/temp/slide_2.png",
+    "output/temp/slide_3.png",
+    "output/temp/slide_4.png",
+    "output/temp/slide_5.png"
+  ],
+  "alt_texts": [
+    "Slide 1: Texto 'A vida te derruba? 🤔 O Estoicismo te ensina a levantar!' sobre um fundo abstrato.",
+    "Slide 2: Texto 'Resiliência estoica é aceitar o que não controlamos...' com uma imagem de uma pessoa meditando.",
+    "Slide 3: Imagem de um bambu curvando-se ao vento com o texto 'Imagine um bambu: ele se curva com o vento, mas não quebra.'",
+    "Slide 4: Texto 'Diante de um desafio, pergunte-se: 'Posso controlar isso?'...' sobre uma imagem de uma bússola.",
+    "Slide 5: Citação de Marco Aurélio 'Você tem poder sobre sua mente...' com a imagem do autor."
+  ],
+  "status": "MOCK_PUBLISHED"
+}
