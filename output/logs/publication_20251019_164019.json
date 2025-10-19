@@ -1,0 +1,32 @@
+{
+  "timestamp": "2025-10-19T16:40:19.488501",
+  "topic": "Felicidade",
+  "caption": "A busca pela felicidade é inerente ao ser humano, mas o que realmente a define? Explore a filosofia da felicidade e descubra como cultivá-la no seu dia a dia! Compartilhe suas reflexões nos comentários! 👇 #felicidade #filosofia #bemestar #autoconhecimento #alegria #satisfacao #qualidadedevida #reflexao #pensamentos #kant",
+  "hashtags": [
+    "felicidade",
+    "filosofia",
+    "bemestar",
+    "autoconhecimento",
+    "alegria",
+    "satisfacao",
+    "qualidadedevida",
+    "reflexao",
+    "pensamentos",
+    "kant"
+  ],
+  "image_paths": [
+    "output/temp/slide_1.png",
+    "output/temp/slide_2.png",
+    "output/temp/slide_3.png",
+    "output/temp/slide_4.png",
+    "output/temp/slide_5.png"
+  ],
+  "alt_texts": [
+    "Slide 1: Texto 'Felicidade: um estado constante ou momentos fugazes?' sobre fundo vibrante.",
+    "Slide 2: Definição de felicidade como alegria, satisfação e bem-estar, com ênfase na discussão filosófica.",
+    "Slide 3: Imagem de um atleta cruzando a linha de chegada, representando a felicidade momentânea e o processo de treinamento.",
+    "Slide 4: Lista de dicas práticas para aplicar o conceito de felicidade no dia a dia: atividades prazerosas, relacionamentos, gratidão.",
+    "Slide 5: Citação de Immanuel Kant sobre a felicidade ser da imaginação, com o nome do autor e obra."
+  ],
+  "status": "MOCK_PUBLISHED"
+}

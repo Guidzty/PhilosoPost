@@ -98,6 +98,15 @@ Retorne APENAS o JSON válido, sem comentários ou texto adicional."""
             
             data = json.loads(response.text)
             
+            if isinstance(data, list):
+                if len(data) > 0:
+                    data = data[0]
+                else:
+                    raise ValueError("Gemini retornou lista vazia")
+            
+            if not isinstance(data, dict):
+                raise ValueError(f"Gemini retornou tipo inesperado: {type(data)}")
+            
             return PhilosophicalContent(**data)
             
         except json.JSONDecodeError as e:
