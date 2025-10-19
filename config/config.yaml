@@ -1,0 +1,54 @@
+# Configuração do Sistema de Geração e Publicação de Carrosséis Filosóficos
+
+# Componentes do Pipeline
+pipeline:
+  generator: "gemini"
+  validator: "philosophical"
+  renderer: "pillow"
+  publisher: "mock"  # Valores: "mock" (para testes) ou "instagram" (para publicação real)
+  storage: "local"    # Valores: "local" ou "s3" (futuro)
+
+# Agendamento de Publicações
+scheduling:
+  enabled: true
+  interval_hours: 24  # Publica a cada 24 horas
+  initial_delay_seconds: 10  # Delay antes da primeira execução
+
+# Diretórios de Saída
+output:
+  images_dir: "output/images"
+  logs_dir: "output/logs"
+  temp_dir: "output/temp"
+
+# Configuração do Gemini
+gemini:
+  model: "gemini-2.0-flash-exp"
+  temperature: 0.9
+  max_output_tokens: 2048
+
+# Configuração do Renderer
+renderer:
+  width: 1080
+  height: 1350
+  background_color: [20, 20, 30]
+  text_color: [255, 255, 255]
+  accent_color: [100, 150, 255]
+
+# Tópicos Filosóficos (opcional - se vazio, Gemini escolhe)
+topics:
+  - "Existencialismo e liberdade"
+  - "Ética e virtude"
+  - "O conceito de felicidade"
+  - "Lógica e argumentação"
+  - "Epistemologia e conhecimento"
+  - "Filosofia da mente"
+  - "Metafísica e realidade"
+  - "Filosofia política e justiça"
+  - "Estética e beleza"
+  - "Filosofia da linguagem"
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "output/logs/app.log"
